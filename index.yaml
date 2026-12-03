@@ -855,6 +855,33 @@ entries:
   rapidpro:
   - apiVersion: v2
     appVersion: v8.0.1
+    created: "2026-12-03T19:49:52.187952298+03:00"
+    dependencies:
+    - condition: redis.enabled
+      name: redis
+      repository: https://charts.bitnami.com/bitnami
+      version: 17.6.0
+    - condition: elasticsearch.enabled
+      name: elasticsearch
+      repository: https://charts.bitnami.com/bitnami
+      version: 19.5.8
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.0.0
+    description: A Helm chart that Deploys RapidPro and its dependency
+    digest: cd52c5f321a9850681667dd9b192ba8e6a142e828bfd7bb70d8116b8a3865e5d
+    icon: https://raw.githubusercontent.com/rapidpro/rapidpro/gh-pages/images/rapidpro.ico
+    maintainers:
+    - email: techops@ona.io
+      name: Ona Engineering
+    name: rapidpro
+    type: application
+    urls:
+    - https://raw.githubusercontent.com/onaio/helm-charts/gh-pages/rapidpro/rapidpro-1.0.2.tgz
+    version: 1.0.2
+  - apiVersion: v2
+    appVersion: v8.0.1
     created: "2026-02-11T15:37:51.858187+03:00"
     dependencies:
     - condition: redis.enabled
